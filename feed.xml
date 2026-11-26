@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Camerata Venezziola | Music Blog</title>
+    <link>https://www.cameratavenezziola.com/blog</link>
+    <description>
+      Música en directo, violín, bodas, eventos y cultura musical.
+    </description>
+    <language>es-ES</language>
+    <ttl>60</ttl>
+  </channel>
+</rss>
